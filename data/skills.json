@@ -1,8 +1,6 @@
 {
-  "Android Development": ["Android", "Kotlin", "Java", "Jetpack Compose", "Material 3", "Android SDK", "Flutter", "Dart", "Riverpod", "Coroutines", "Flow", "StateFlow", "RxJava", "Dart async/await", "Android Profiler"],
-  "React Native": ["React Native", "TypeScript", "JavaScript", "Expo", "Navigation", "FlatList", "Camera and permissions", "React Hooks", "Async programming", "Component architecture", "Testing and debugging"],
-  "Architecture": ["Clean Architecture", "MVVM", "MVI", "SOLID", "Feature-first architecture", "Modularization", "Multi-module architecture", "Repository pattern", "Gradle", "Developer tooling", "MCP"],
-  "CI/CD & DevOps": ["Git", "GitHub", "GitHub Actions", "CI/CD", "Automated builds", "Release pipelines", "Version control", "Build automation", "Testing and debugging"],
-  "Jira & Collaboration": ["Jira", "Agile / Scrum", "Five-member Agile team", "Sprint planning", "Task tracking", "Bug management", "Confluence", "Technical documentation", "Release coordination"],
-  "Backend & APIs": ["Dio", "Retrofit", "OkHttp", "REST APIs", "GraphQL", "Supabase", "Firebase", "Ktor", "WebSockets", "Supabase Edge Functions", "OpenAI", "LLM integration", "AI-assisted applications", "Computer Vision", "TensorFlow Lite", "Android Sensors", "Device Orientation APIs", "Personalized model pipeline", "Activity / exercise recognition", "Prompt-driven features", "RAG-style professional context"]
+  "Mobile Development": ["Android Native", "Kotlin / Java", "Jetpack Compose", "Flutter", "React Native"],
+  "Frontend & Backend": ["React", "JavaScript / HTML", "Node.js", "REST APIs", "WebSockets"],
+  "DevOps & Observability": ["Docker", "GitHub Actions", "CI/CD", "Prometheus", "Grafana", "Alertmanager"],
+  "Engineering": ["MVVM / Clean Architecture", "Kotlin Coroutines / Flow", "Bash scripting", "Python (basic)", "Git / Gradle", "Firebase / Supabase"]
 }

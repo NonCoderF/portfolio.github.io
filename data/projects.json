@@ -1,4 +1,15 @@
 [{
+    "id": "sentinaloops",
+    "name": "SentinalOops",
+    "type": "DevOps / Observability / Infrastructure Engineering",
+    "status": "FEATURED",
+    "version": "Containerized monitoring environment",
+    "description": "An observability and incident recovery platform integrating Prometheus, Grafana, Alertmanager, and Docker to monitor service health, visualize operational metrics, investigate failures, and support recovery workflows.",
+    "technologies": ["Docker", "Prometheus", "Grafana", "Alertmanager", "Monitoring", "Recovery Workflows"],
+    "href": "https://github.com/NonCoderF/SentinalOops",
+    "links": [{"label": "View on GitHub", "href": "https://github.com/NonCoderF/SentinalOops", "primary": true}],
+    "note": "Independent engineering project demonstrating service health monitoring, dashboards, alert management, email recovery, manual recovery commands, containerized operations, and service failure/recovery workflows."
+  }, {
     "id": "ai-vision-ocr",
     "name": "AI Vision — Intelligent OCR & Image Analysis",
     "type": "React Native / TypeScript / AI application",
@@ -280,7 +291,7 @@
     "status": "PRODUCTION",
     "version": "Jul 2020 - May 2026",
     "description": "Enterprise Android applications serving employee engagement and wellness, modernized through MVVM, Jetpack Compose, Material 3, performance work, and reusable components.",
-    "role": "Senior Android Developer with ownership across modernization, architecture, Compose migration, and platform readiness.",
+    "role": "Fullstack DevOps Engineer with ownership across Android modernization, architecture, Compose migration, and platform readiness.",
     "challenge": "Modernize production Android surfaces while supporting active enterprise product delivery.",
     "technologies": [
       "Kotlin",
