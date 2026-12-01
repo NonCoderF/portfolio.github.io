@@ -1,4 +1,85 @@
 [{
+    "id": "adaptive-exercise-recognition-featured",
+    "name": "Adaptive Exercise Recognition",
+    "type": "Production Android computer-vision case study",
+    "status": "01 / VANTAGE FIT",
+    "version": "Rules to TensorFlow Lite",
+    "description": "Production Android exercise recognition built on skeletal landmarks, Android sensors, validation gates and TensorFlow Lite. The case study distinguishes Vantage Fit work from independent experimentation.",
+    "technologies": ["Kotlin", "Android SDK", "ML Kit Pose Detection", "TensorFlow Lite", "Skeletal landmarks", "Android sensors"],
+    "href": "#adaptive-exercise-recognition",
+    "links": [{"label": "Read case study", "href": "#adaptive-exercise-recognition", "primary": true}]
+  }, {
+    "id": "archguard-featured",
+    "name": "ArchGuard",
+    "type": "Open-source Android Gradle Plugin and CLI",
+    "status": "02 / OPEN SOURCE",
+    "version": "Architecture tooling",
+    "description": "Kotlin and Gradle tooling for executable architecture rules, modularization and Clean Architecture validation.",
+    "technologies": ["Kotlin", "Gradle Plugin Development", "Architecture Rules", "Modularization", "Clean Architecture"],
+    "href": "https://github.com/NonCoderF/ArchGuard",
+    "links": [{"label": "View on GitHub", "href": "https://github.com/NonCoderF/ArchGuard", "primary": true}]
+  }, {
+    "id": "sonicbridge-featured",
+    "name": "SonicBridge",
+    "type": "Android TV and mobile audio streaming",
+    "status": "03 / PUBLISHED",
+    "version": "Local Wi-Fi audio",
+    "description": "Android TV to mobile audio streaming using AudioPlaybackCapture, Ktor WebSockets, PCM audio, AudioTrack, foreground services and local Wi-Fi networking.",
+    "technologies": ["AudioPlaybackCapture", "Ktor WebSockets", "PCM audio", "AudioTrack", "Foreground services"],
+    "href": "#sonicbridge",
+    "links": [{"label": "TV repository", "href": "https://github.com/NonCoderF/Wifi-Sound-Transmitter-TV-App", "primary": true}, {"label": "Mobile repository", "href": "https://github.com/NonCoderF/Sonic-Bridge"}]
+  }, {
+    "id": "biometric-sdk-featured",
+    "name": "Biometric SDK",
+    "type": "Reusable Android authentication library",
+    "status": "04 / OPEN SOURCE",
+    "version": "Lifecycle-aware SDK",
+    "description": "Reusable Kotlin library wrapping AndroidX BiometricPrompt behind a lifecycle-aware integration surface.",
+    "technologies": ["Kotlin", "AndroidX BiometricPrompt", "Lifecycle-aware architecture"],
+    "href": "https://github.com/NonCoderF/biometric-sdk",
+    "links": [{"label": "View on GitHub", "href": "https://github.com/NonCoderF/biometric-sdk", "primary": true}]
+  }, {
+    "id": "formfit-featured",
+    "name": "FormFit",
+    "type": "Android / Computer Vision",
+    "status": "05 / PUBLISHED",
+    "version": "Camera-based exercise recognition",
+    "description": "Camera-based exercise recognition using ML Kit and TensorFlow Lite, with Jetpack Compose, CameraX and maintainable Android architecture.",
+    "technologies": ["Kotlin", "Jetpack Compose", "CameraX", "ML Kit", "TensorFlow Lite"],
+    "href": "#formfit",
+    "links": [{"label": "Read case study", "href": "#formfit", "primary": true}]
+  }, {
+    "id": "findmyrecipe-featured",
+    "name": "FindMyRecipe",
+    "type": "Jetpack Compose ingredient recognition and AI recipes",
+    "status": "06 / LIVE",
+    "version": "Android application",
+    "description": "Jetpack Compose ingredient recognition and AI recipe discovery built for a practical mobile experience.",
+    "technologies": ["Kotlin", "Jetpack Compose", "Supabase", "AI"],
+    "href": "https://play.google.com/store/apps/details?id=com.sparkstudios.findmyrecipe&hl=en",
+    "links": [{"label": "View on Google Play", "href": "https://play.google.com/store/apps/details?id=com.sparkstudios.findmyrecipe&hl=en", "primary": true}]
+  }, {
+    "id": "taporiai-featured",
+    "name": "Tapori AI",
+    "type": "Android, Flutter and AI chat",
+    "status": "07 / MOBILE",
+    "version": "Multi-client architecture",
+    "description": "AI chat application with authentication, contextual chat, credits, payments, Supabase Edge Functions and OpenAI integration.",
+    "technologies": ["Kotlin", "Jetpack Compose", "Flutter", "Dart", "Supabase", "OpenAI"],
+    "href": "https://github.com/NonCoderF/tapori-ai",
+    "links": [{"label": "View source", "href": "https://github.com/NonCoderF/tapori-ai", "primary": true}]
+  }, {
+    "id": "sentinaloops-featured",
+    "name": "SentinalOops",
+    "type": "Independent observability and recovery project",
+    "status": "08 / ADDITIONAL PROJECT",
+    "version": "GitHub + demonstration",
+    "description": "A separate engineering project for monitoring services, visualizing operational metrics, investigating incidents and demonstrating controlled recovery workflows.",
+    "technologies": ["Docker", "Prometheus", "Grafana", "Alertmanager", "Monitoring", "Recovery workflows"],
+    "href": "https://github.com/NonCoderF/SentinalOops",
+    "video": "https://www.youtube.com/embed/cTIqUW10LMU",
+    "links": [{"label": "View on GitHub", "href": "https://github.com/NonCoderF/SentinalOops", "primary": true}]
+  }, {
     "id": "sentinaloops",
     "name": "SentinalOops",
     "type": "DevOps / Observability / Infrastructure Engineering",

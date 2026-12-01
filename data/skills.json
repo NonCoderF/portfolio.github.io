@@ -1,6 +1,8 @@
 {
-  "Mobile Development": ["Android Native", "Kotlin / Java", "Jetpack Compose", "Flutter", "React Native"],
-  "Frontend & Backend": ["React", "JavaScript / HTML", "Node.js", "REST APIs", "WebSockets"],
-  "DevOps & Observability": ["Docker", "GitHub Actions", "CI/CD", "Prometheus", "Grafana", "Alertmanager"],
-  "Engineering": ["MVVM / Clean Architecture", "Kotlin Coroutines / Flow", "Bash scripting", "Python (basic)", "Git / Gradle", "Firebase / Supabase"]
+  "Native Android": ["Kotlin", "Java", "Android SDK", "Jetpack Compose", "Material 3", "Android Lifecycle", "WorkManager", "Services"],
+  "Architecture": ["MVVM", "Clean Architecture", "Modularization", "Hilt", "Dagger", "StateFlow", "LiveData"],
+  "Networking and Data": ["Retrofit", "OkHttp", "Apollo GraphQL", "REST APIs", "Room", "SQLite", "Firebase"],
+  "Computer Vision": ["CameraX", "ML Kit Pose Detection", "TensorFlow Lite", "Skeletal landmarks", "Kalman filtering"],
+  "Engineering Tools": ["Android Studio", "Gradle", "Git", "GitHub", "GitHub Actions", "CI/CD", "Jira", "Confluence"],
+  "Additional Technologies": ["Flutter", "Dart", "React Native", "TypeScript", "Node.js", "Fastify", "Supabase", "Docker", "Prometheus", "Grafana"]
 }

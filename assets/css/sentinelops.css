@@ -88,6 +88,12 @@
 .hero-editorial-copy .hero-tech-strip strong { display: block; flex-basis: 100%; color: var(--accent); font: 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; }
 .skill-context { color: var(--accent); font: 10px var(--mono); letter-spacing: .05em; text-transform: uppercase; margin: -10px 0 16px; }
 .sentinelops-skill-card { border-color: rgba(0, 245, 255, .24); }
+.sentinelops-project-video { margin-top: 24px; border: 1px solid rgba(0, 245, 255, .2); border-radius: 10px; overflow: hidden; background: rgba(2, 8, 20, .45); }
+.sentinelops-project-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+.sentinelops-project-video--art { position: absolute; inset: 0; z-index: 0; margin: 0; border: 0; border-radius: 0; }
+.sentinelops-project-video--art iframe { width: 100%; height: 100%; aspect-ratio: auto; }
+.project-art:has(.sentinelops-project-video--art) .art-label { z-index: 2; text-shadow: 0 1px 8px #000; }
+.project-art:has(.sentinelops-project-video--art) .shield-icon { display: none; }
 .reliability-focus { display: block; color: var(--accent); font: 10px var(--mono); letter-spacing: .08em; margin: 8px 0 0; }
 .digital-me-project-card { display: block !important; grid-column: span 2; }
 
