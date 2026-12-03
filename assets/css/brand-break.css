@@ -1,0 +1,4 @@
+.brand-name{white-space:nowrap}
+.brand-name span{white-space:normal}
+.brand-name span br{display:block}
+@media(max-width:460px){.brand-name{display:inline-block;font-size:12px;line-height:1.2}.brand-name span{display:inline-block}}

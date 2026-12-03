@@ -1,10 +1,10 @@
 [
   {
-    "period": "Jul 2020 - May 2026",
+    "period": "July 2020 – May 2026",
     "role": "Senior Android Developer",
     "company": "Vantage Circle",
     "location": "Guwahati, India",
-    "mission": "Enterprise Android products including Vantage Circle and Vantage Fit: 60%+ legacy MVP to MVVM migration, 25+ XML to Jetpack Compose screens, Material 3 adoption, feature-based architecture, Retrofit and Apollo GraphQL, Coroutines and Flow, SQLite to Room modernization, ML Kit, TensorFlow Lite, Android Profiler, and Android 15 compatibility.",
+    "mission": "Modernized production Android applications across Vantage Circle and Vantage Fit: migrated 60%+ of the legacy MVP codebase to MVVM, moved 25+ screens to Jetpack Compose, introduced feature-based modular architecture, and handled computer vision, production debugging, performance optimization, and Android compatibility.",
     "technologies": [
       "Kotlin",
       "Jetpack Compose",
@@ -18,11 +18,11 @@
     ]
   },
   {
-    "period": "2018 - 2020",
-    "role": "Mobile & Web Developer",
+    "period": "June 2018 – June 2020",
+    "role": "Web & App Developer",
     "company": "GeekWorkX Technologies",
     "location": "Guwahati, India",
-    "mission": "Android applications, React Native, REST APIs, PHP and MySQL across the full product lifecycle.",
+    "mission": "Built and maintained web and mobile applications across the product lifecycle, working with Android, React Native, REST APIs, PHP, and MySQL.",
     "technologies": [
       "Java",
       "Kotlin",
@@ -32,7 +32,7 @@
     ]
   },
   {
-    "period": "2018",
+    "period": "April 2018 – June 2018",
     "role": "Android Developer",
     "company": "KBG Software",
     "location": "Guwahati, India",
