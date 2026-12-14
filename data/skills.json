@@ -4,5 +4,8 @@
   "Networking and Data": ["Retrofit", "OkHttp", "Apollo GraphQL", "REST APIs", "Room", "SQLite", "Firebase"],
   "Computer Vision": ["CameraX", "ML Kit Pose Detection", "TensorFlow Lite", "Skeletal landmarks", "Kalman filtering"],
   "Engineering Tools": ["Android Studio", "Gradle", "Git", "GitHub", "GitHub Actions", "CI/CD", "Jira", "Confluence"],
-  "Additional Technologies": ["Flutter", "Dart", "React Native", "TypeScript", "Node.js", "Fastify", "Supabase", "Docker", "Prometheus", "Grafana"]
+  "Additional Technologies": ["Flutter", "Dart", "React Native", "TypeScript", "Node.js", "Fastify", "Supabase", "Docker", "Prometheus", "PromQL", "Grafana", "Kubernetes", "Helm", "Linux", "PostgreSQL", "GitHub Actions", "CI/CD"],
+  "Microsoft Stack": ["C#", ".NET", ".NET Core", "ASP.NET Core", "MVC", "Web API", "REST APIs", "Blazor", "SQL Server", "T-SQL", "Microservices", "OOP/OOPS", "SOLID Principles", "Design Patterns"],
+  "Frontend and Web": ["HTML5", "CSS", "JavaScript", "TypeScript", "React", "Vite", "Bootstrap", "jQuery"],
+  "AI-Assisted Engineering": ["AI-assisted development", "OpenAI API", "LLM integration", "Computer Vision", "TensorFlow Lite", "ML Kit Pose Detection"]
 }
